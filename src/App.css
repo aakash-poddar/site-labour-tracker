@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+
+.app {
+  height: 100vh;
+  font-family: Segoe UI;
+}
+
+.topbar {
+  height: 55px;
+  background: #1e3c72;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 15px;
+}
+
+.layout {
+  display: flex;
+  height: calc(100vh - 55px);
+}
+
+.sidebar {
+  width: 0;
+  overflow: hidden;
+  background: #243b55;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.sidebar.open {
+  width: 20%;
+  padding: 20px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  background: #1e90ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.edit { background: orange; }
+.delete { background: crimson; color: white; }
